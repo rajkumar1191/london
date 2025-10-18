@@ -1,0 +1,130 @@
+[debug] [2025-10-18T03:34:11.166Z] ----------------------------------------------------------------------
+[debug] [2025-10-18T03:34:11.172Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\rajku\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-18T03:34:11.173Z] CLI Version:   14.15.2
+[debug] [2025-10-18T03:34:11.173Z] Platform:      win32
+[debug] [2025-10-18T03:34:11.173Z] Node Version:  v22.18.0
+[debug] [2025-10-18T03:34:11.173Z] Time:          Sat Oct 18 2025 09:04:11 GMT+0530 (India Standard Time)
+[debug] [2025-10-18T03:34:11.173Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-18T03:34:11.175Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-10-18T03:34:11.227Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-18T03:34:11.227Z] > authorizing via signed-in user (rema1191@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\londonsalon
+
+[debug] [2025-10-18T03:34:12.555Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-10-18T03:34:12.555Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-10-18T03:34:20.683Z] Checked if tokens are valid: false, expires at: 1760360213055
+[debug] [2025-10-18T03:34:20.683Z] Checked if tokens are valid: false, expires at: 1760360213055
+[debug] [2025-10-18T03:34:20.684Z] > refreshing access token with scopes: []
+[debug] [2025-10-18T03:34:20.686Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-18T03:34:20.686Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-18T03:34:21.206Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-18T03:34:21.206Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-18T03:34:21.212Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-10-18T03:34:22.735Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-10-18T03:34:22.735Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Don't want to scroll through all your projects? If you know your project ID, you can initialize it directly using firebase init --project <project_id>.
+ 
+[info] i  Using project bnassociate-0109 (BNAssociate) 
+[info] 
+=== Hosting Setup
+[debug] [2025-10-18T03:34:29.597Z] Checked if tokens are valid: true, expires at: 1760762060206
+[debug] [2025-10-18T03:34:29.597Z] Checked if tokens are valid: true, expires at: 1760762060206
+[debug] [2025-10-18T03:34:29.597Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 [none]
+[debug] [2025-10-18T03:34:30.209Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 200
+[debug] [2025-10-18T03:34:30.209Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 {"projectId":"bnassociate-0109","projectNumber":"1095345612532","displayName":"BNAssociate","name":"projects/bnassociate-0109","resources":{"hostingSite":"bnassociate-0109","locationId":"us-central"},"state":"ACTIVE","etag":"1_4ec4db24-a525-4ee6-9521-9e29ae8b6aa6"}
+[debug] [2025-10-18T03:34:59.510Z] ----------------------------------------------------------------------
+[debug] [2025-10-18T03:34:59.511Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\rajku\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-18T03:34:59.512Z] CLI Version:   14.15.2
+[debug] [2025-10-18T03:34:59.512Z] Platform:      win32
+[debug] [2025-10-18T03:34:59.512Z] Node Version:  v22.18.0
+[debug] [2025-10-18T03:34:59.512Z] Time:          Sat Oct 18 2025 09:04:59 GMT+0530 (India Standard Time)
+[debug] [2025-10-18T03:34:59.512Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-18T03:34:59.515Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-18T03:34:59.515Z] > authorizing via signed-in user (rema1191@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\londonsalon
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-10-18T03:35:03.785Z] Using project from CLI flag: bnassociate-0109
+[debug] [2025-10-18T03:35:03.787Z] Checked if tokens are valid: true, expires at: 1760762060206
+[debug] [2025-10-18T03:35:03.787Z] Checked if tokens are valid: true, expires at: 1760762060206
+[debug] [2025-10-18T03:35:03.789Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 [none]
+[debug] [2025-10-18T03:35:05.187Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 200
+[debug] [2025-10-18T03:35:05.187Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 {"projectId":"bnassociate-0109","projectNumber":"1095345612532","displayName":"BNAssociate","name":"projects/bnassociate-0109","resources":{"hostingSite":"bnassociate-0109","locationId":"us-central"},"state":"ACTIVE","etag":"1_4ec4db24-a525-4ee6-9521-9e29ae8b6aa6"}
+[info] i  Using project bnassociate-0109 (BNAssociate) 
+[info] 
+=== Hosting Setup
+[debug] [2025-10-18T03:35:05.799Z] Checked if tokens are valid: true, expires at: 1760762060206
+[debug] [2025-10-18T03:35:05.799Z] Checked if tokens are valid: true, expires at: 1760762060206
+[debug] [2025-10-18T03:35:05.800Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 [none]
+[debug] [2025-10-18T03:35:06.560Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 200
+[debug] [2025-10-18T03:35:06.560Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/bnassociate-0109 {"projectId":"bnassociate-0109","projectNumber":"1095345612532","displayName":"BNAssociate","name":"projects/bnassociate-0109","resources":{"hostingSite":"bnassociate-0109","locationId":"us-central"},"state":"ACTIVE","etag":"1_4ec4db24-a525-4ee6-9521-9e29ae8b6aa6"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2025-10-18T03:35:18.236Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/releases.json [none]
+[debug] [2025-10-18T03:35:18.849Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/releases.json 200
+[debug] [2025-10-18T03:35:18.850Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/releases.json {"current":{"version":"12.4.0","browserURL":"https://www.gstatic.com/firebasejs/12.4.0/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/12.4.0/firebase.tgz"},"live":{"version":"12.4","browserURL":"https://www.gstatic.com/firebasejs/live/12.4/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/live/12.4/firebase.tgz"},"components":{"ai":"https://www.gstatic.com/firebasejs/12.4.0/firebase-ai.js","analytics":"https://www.gstatic.com/firebasejs/12.4.0/firebase-analytics.js","app":"https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js","app-check":"https://www.gstatic.com/firebasejs/12.4.0/firebase-app-check.js","auth":"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js","auth/cordova":"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth/cordova.js","auth/web-extension":"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth/web-extension.js","functions":"https://www.gstatic.com/firebasejs/12.4.0/firebase-functions.js","firestore":"https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js","firestore/lite":"https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore/lite.js","installations":"https://www.gstatic.com/firebasejs/12.4.0/firebase-installations.js","storage":"https://www.gstatic.com/firebasejs/12.4.0/firebase-storage.js","performance":"https://www.gstatic.com/firebasejs/12.4.0/firebase-performance.js","remote-config":"https://www.gstatic.com/firebasejs/12.4.0/firebase-remote-config.js","messaging":"https://www.gstatic.com/firebasejs/12.4.0/firebase-messaging.js","messaging/sw":"https://www.gstatic.com/firebasejs/12.4.0/firebase-messaging/sw.js","database":"https://www.gstatic.com/firebasejs/12.4.0/firebase-database.js","data-connect":"https://www.gstatic.com/firebasejs/12.4.0/firebase-data-connect.js","firestore.memory":"https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.memory.js"}}
+[info] +  Wrote public/index.html 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming D:\londonsalon is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=94095292&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2025-10-18T03:35:20.804Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2025-10-18T03:35:20.804Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2025-10-18T03:35:21.809Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2025-10-18T03:35:21.809Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2025-10-18T03:35:21.818Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2025-10-18T03:35:22.865Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2025-10-18T03:35:22.865Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"rajkumar1191","id":24971273,"node_id":"MDQ6VXNlcjI0OTcxMjcz","avatar_url":"https://avatars.githubusercontent.com/u/24971273?v=4","gravatar_id":"","url":"https://api.github.com/users/rajkumar1191","html_url":"https://github.com/rajkumar1191","followers_url":"https://api.github.com/users/rajkumar1191/followers","following_url":"https://api.github.com/users/rajkumar1191/following{/other_user}","gists_url":"https://api.github.com/users/rajkumar1191/gists{/gist_id}","starred_url":"https://api.github.com/users/rajkumar1191/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/rajkumar1191/subscriptions","organizations_url":"https://api.github.com/users/rajkumar1191/orgs","repos_url":"https://api.github.com/users/rajkumar1191/repos","events_url":"https://api.github.com/users/rajkumar1191/events{/privacy}","received_events_url":"https://api.github.com/users/rajkumar1191/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":21,"public_gists":0,"followers":2,"following":1,"created_at":"2017-01-07T06:27:56Z","updated_at":"2025-10-14T16:49:18Z","private_gists":0,"total_private_repos":9,"owned_private_repos":9,"disk_usage":119493,"collaborators":2,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as rajkumar1191 
+[info] 
+[debug] [2025-10-18T03:35:40.316Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-10-18T03:35:41.104Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-10-18T03:35:41.104Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 

@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="London Salon & Aesthetics Bommasandra - Premier salon in Bengaluru for hair, beauty, makeup, and skin treatments. Expert care for men and women."
+    />
+    <meta
+      name="keywords"
+      content="salon Bengaluru, hair salon, bridal makeup, skin treatment, hair color, beauty salon Bommasandra"
+    />
+    <title>
+      London Salon & Aesthetics | Best Salon in Bommasandra, Bengaluru
+    </title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary: #1a1a1a;
+        --secondary: #f5f5f5;
+        --accent: #d4a574;
+        --text-dark: #2c2c2c;
+        --text-light: #666;
+        --white: #ffffff;
+        --border: #e0e0e0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        background: var(--white);
+      }
+
+      /* Header */
+      header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        z-index: 1000;
+        transition: all 0.3s ease;
+      }
+
+      nav {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 1.2rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary);
+        letter-spacing: 1px;
+      }
+
+      .logo span {
+        color: var(--accent);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2.5rem;
+        list-style: none;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+        position: relative;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--accent);
+        transition: width 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--accent);
+      }
+
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      .menu-toggle {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+        gap: 5px;
+      }
+
+      .menu-toggle span {
+        width: 25px;
+        height: 3px;
+        background: var(--primary);
+        transition: all 0.3s ease;
+      }
+
+      /* Hero Section */
+      .hero {
+        height: 100vh;
+        background: linear-gradient(
+            135deg,
+            rgba(26, 26, 26, 0.7),
+            rgba(212, 165, 116, 0.3)
+          ),
+          url("https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: var(--white);
+        position: relative;
+        margin-top: 80px;
+      }
+
+      .hero-content {
+        max-width: 800px;
+        padding: 2rem;
+        animation: fadeInUp 1s ease;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      }
+
+      .hero p {
+        font-size: 1.3rem;
+        margin-bottom: 2.5rem;
+        line-height: 1.8;
+        font-weight: 300;
+      }
+
+      .cta-button {
+        display: inline-block;
+        padding: 1rem 2.5rem;
+        background: var(--accent);
+        color: var(--white);
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(212, 165, 116, 0.4);
+      }
+
+      .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 25px rgba(212, 165, 116, 0.6);
+        background: #c49561;
+      }
+
+      /* Section Styles */
+      section {
+        padding: 5rem 2rem;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 4rem;
+      }
+
+      .section-header h2 {
+        font-size: 2.8rem;
+        margin-bottom: 1rem;
+        color: var(--primary);
+        font-weight: 700;
+      }
+
+      .section-header p {
+        font-size: 1.1rem;
+        color: var(--text-light);
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .accent-line {
+        width: 80px;
+        height: 3px;
+        background: var(--accent);
+        margin: 1rem auto;
+      }
+
+      /* About Section */
+      .about {
+        background: var(--secondary);
+      }
+
+      .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+      }
+
+      .about-text h3 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+        color: var(--primary);
+      }
+
+      .about-text p {
+        color: var(--text-light);
+        font-size: 1.05rem;
+        line-height: 1.8;
+        margin-bottom: 1rem;
+      }
+
+      .about-image {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .about-image img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .about-image:hover img {
+        transform: scale(1.05);
+      }
+
+      /* Services Grid */
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2.5rem;
+      }
+
+      .service-card {
+        background: var(--white);
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        cursor: pointer;
+      }
+
+      .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .service-image {
+        width: 100%;
+        height: 250px;
+        overflow: hidden;
+      }
+
+      .service-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .service-card:hover .service-image img {
+        transform: scale(1.1);
+      }
+
+      .service-info {
+        padding: 1.8rem;
+        text-align: center;
+      }
+
+      .service-info h3 {
+        font-size: 1.4rem;
+        margin-bottom: 0.8rem;
+        color: var(--primary);
+      }
+
+      .service-info p {
+        color: var(--text-light);
+        font-size: 0.95rem;
+      }
+
+      /* Gallery */
+      .gallery {
+        background: var(--secondary);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .gallery-item {
+        position: relative;
+        height: 350px;
+        border-radius: 10px;
+        overflow: hidden;
+        cursor: pointer;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: all 0.5s ease;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.1);
+        filter: brightness(0.8);
+      }
+
+      .gallery-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(212, 165, 116, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .gallery-item:hover .gallery-overlay {
+        opacity: 1;
+      }
+
+      /* Team Section */
+      .team-intro {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 4rem;
+        padding: 2rem;
+        background: var(--secondary);
+        border-radius: 10px;
+      }
+
+      .team-intro h3 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: var(--primary);
+      }
+
+      .team-intro p {
+        color: var(--text-light);
+        line-height: 1.8;
+      }
+
+      /* Testimonials */
+      .testimonials {
+        background: linear-gradient(135deg, var(--primary), #2a2a2a);
+        color: var(--white);
+      }
+
+      .testimonials .section-header h2,
+      .testimonials .section-header p {
+        color: var(--white);
+      }
+
+      .testimonial-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2.5rem;
+      }
+
+      .testimonial-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        padding: 2.5rem;
+        border-radius: 10px;
+        text-align: center;
+        transition: all 0.3s ease;
+      }
+
+      .testimonial-card:hover {
+        background: rgba(255, 255, 255, 0.15);
+        transform: translateY(-5px);
+      }
+
+      .testimonial-image {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        margin: 0 auto 1.5rem;
+        border: 3px solid var(--accent);
+        overflow: hidden;
+      }
+
+      .testimonial-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .testimonial-text {
+        font-style: italic;
+        margin-bottom: 1rem;
+        line-height: 1.8;
+      }
+
+      .testimonial-author {
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      /* Pricing Section */
+      .pricing {
+        background: var(--secondary);
+      }
+
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+
+      .pricing-card {
+        background: var(--white);
+        padding: 2.5rem;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+      }
+
+      .pricing-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      }
+
+      .pricing-card h3 {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+        color: var(--primary);
+      }
+
+      .pricing-list {
+        list-style: none;
+      }
+
+      .pricing-list li {
+        padding: 0.8rem 0;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        color: var(--text-light);
+      }
+
+      .pricing-list li:last-child {
+        border-bottom: none;
+      }
+
+      .price {
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      /* Contact Section */
+      .contact-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+
+      .contact-info {
+        background: var(--secondary);
+        padding: 3rem;
+        border-radius: 10px;
+      }
+
+      .contact-info h3 {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+        color: var(--primary);
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 1.5rem;
+      }
+
+      .contact-icon {
+        width: 50px;
+        height: 50px;
+        background: var(--accent);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1rem;
+        flex-shrink: 0;
+        color: var(--white);
+        font-weight: bold;
+      }
+
+      .contact-details h4 {
+        font-size: 1.1rem;
+        margin-bottom: 0.3rem;
+        color: var(--primary);
+      }
+
+      .contact-details p {
+        color: var(--text-light);
+      }
+
+      .contact-form {
+        background: var(--white);
+        padding: 3rem;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: var(--text-dark);
+        font-weight: 500;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        width: 100%;
+        padding: 0.9rem;
+        border: 2px solid var(--border);
+        border-radius: 5px;
+        font-family: inherit;
+        font-size: 1rem;
+        transition: border-color 0.3s ease;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--accent);
+      }
+
+      .form-group textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .submit-button {
+        width: 100%;
+        padding: 1rem;
+        background: var(--accent);
+        color: var(--white);
+        border: none;
+        border-radius: 5px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .submit-button:hover {
+        background: #c49561;
+        transform: translateY(-2px);
+      }
+
+      /* Map Section */
+      .map-section {
+        background: var(--secondary);
+        padding: 0;
+      }
+
+      .map-container {
+        width: 100%;
+        height: 500px;
+        border: none;
+        filter: grayscale(20%);
+      }
+
+      .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+
+      /* Footer */
+      footer {
+        background: var(--primary);
+        color: var(--white);
+        padding: 3rem 2rem 1rem;
+      }
+
+      .footer-content {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 3rem;
+        margin-bottom: 2rem;
+      }
+
+      .footer-section h3 {
+        color: var(--accent);
+        margin-bottom: 1rem;
+      }
+
+      .footer-section p,
+      .footer-section a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        display: block;
+        margin-bottom: 0.5rem;
+        transition: color 0.3s ease;
+      }
+
+      .footer-section a:hover {
+        color: var(--accent);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.6);
+      }
+
+      /* Animations */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Responsive Design */
+      @media (max-width: 968px) {
+        .nav-links {
+          position: fixed;
+          left: -100%;
+          top: 80px;
+          flex-direction: column;
+          background: var(--white);
+          width: 100%;
+          text-align: center;
+          transition: 0.3s;
+          box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+          padding: 2rem 0;
+        }
+
+        .nav-links.active {
+          left: 0;
+        }
+
+        .menu-toggle {
+          display: flex;
+        }
+
+        .hero {
+          margin-top: 80px;
+        }
+
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .hero p {
+          font-size: 1.1rem;
+        }
+
+        .about-content,
+        .contact-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .section-header h2 {
+          font-size: 2.2rem;
+        }
+
+        section {
+          padding: 3rem 1.5rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .hero h1 {
+          font-size: 2rem;
+        }
+
+        .hero p {
+          font-size: 1rem;
+        }
+
+        .services-grid,
+        .gallery-grid,
+        .testimonial-grid,
+        .pricing-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav>
+        <div class="logo">LONDON <span>SALON</span></div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Best Salon In Bengaluru</h1>
+        <p>
+          Expert hair, beauty, and makeup services for men and women. Experience
+          luxury and professionalism at London Salon & Aesthetics, Bommasandra.
+        </p>
+        <a href="#contact" class="cta-button">Book Appointment</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About London Salon & Aesthetics</h2>
+          <div class="accent-line"></div>
+          <p>
+            Your destination for premium hair, makeup, and skin services in
+            Bengaluru
+          </p>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Salon in Bengaluru | Hair, Makeup, Skin</h3>
+            <p>
+              Looking for the Best Salon in Bengaluru for Hair, Makeup, and Skin
+              services? Look no further than London Salon & Aesthetics. Known
+              for our professional expertise and outstanding results, we
+              specialize in modern hair styling, bridal and party makeup, and
+              customized skin care treatments for both men and women.
+            </p>
+            <p>
+              Our team of certified experts is passionate about delivering
+              services that are not only high in quality but also tailored to
+              your unique style and skin needs. Whether you're after a fresh
+              haircut, bold hair color, or glowing skin, we offer a complete
+              range of services to help you look and feel your best.
+            </p>
+            <p>
+              Whether it is simple threading, haircuts or a bridal makeup, we
+              serve you with all your beauty needs with the best products
+              coupled with dedicated services on board.
+            </p>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800"
+              alt="London Salon Interior"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <div class="accent-line"></div>
+          <p>Comprehensive beauty solutions tailored to your needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600"
+                alt="Bridal Makeup"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Bridal Make Up</h3>
+              <p>
+                Expert bridal makeup services to make your special day
+                unforgettable with stunning, long-lasting looks.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"
+                alt="Makeup Services"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Make Up</h3>
+              <p>
+                Professional makeup for all occasions including parties, events,
+                and photoshoots.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+                alt="Fashion Makeup"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Fashion Make Up</h3>
+              <p>
+                Trendy and bold makeup styles for fashion-forward individuals
+                and special events.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600"
+                alt="Hair Color"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Hair Color</h3>
+              <p>
+                Professional hair coloring services with premium products for
+                vibrant, long-lasting results.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600"
+                alt="Hair Cut"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Hair Cut</h3>
+              <p>
+                Modern and classic haircuts tailored to suit your face shape and
+                personal style.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600"
+                alt="Hair Styling"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Hair Setting</h3>
+              <p>
+                Professional hair styling and setting for special occasions and
+                everyday elegance.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600"
+                alt="Skin Treatment"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Skin Treatment</h3>
+              <p>
+                Customized skincare treatments for glowing, healthy skin using
+                advanced techniques.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600"
+                alt="Professional Photoshoot"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-info">
+              <h3>Professional Photoshoot</h3>
+              <p>
+                Complete makeover and styling services for professional
+                photography sessions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2>See Our Work</h2>
+          <div class="accent-line"></div>
+          <p>A glimpse of our exceptional transformations</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600"
+              alt="Gallery Image 1"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"></div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+              alt="Gallery Image 2"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"></div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"
+              alt="Gallery Image 3"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"></div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600"
+              alt="Gallery Image 4"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"></div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600"
+              alt="Gallery Image 5"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"></div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600"
+              alt="Gallery Image 6"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Expert Team</h2>
+          <div class="accent-line"></div>
+          <p>Meet the professionals behind your transformation</p>
+        </div>
+        <div class="team-intro">
+          <h3>Certified Beauty Experts</h3>
+          <p>
+            Our team of certified experts is passionate about delivering
+            services that are not only high in quality but also tailored to your
+            unique style and skin needs. With years of experience in the beauty
+            industry, our professionals stay updated with the latest trends and
+            techniques to bring you the best in hair, makeup, and skincare
+            services.
+          </p>
+          <p>
+            Each member of our team is dedicated to understanding your vision
+            and bringing it to life with precision, creativity, and care. We
+            believe that every client deserves personalized attention and
+            exceptional service.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Clients Speak</h2>
+          <div class="accent-line"></div>
+          <p>
+            Hear what our satisfied clients have to say about their experience
+          </p>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-image">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200"
+                alt="Client 1"
+                loading="lazy"
+              />
+            </div>
+            <p class="testimonial-text">
+              "The bridal makeup service was absolutely stunning! The team
+              understood exactly what I wanted and made me feel like a princess
+              on my special day. Highly recommended!"
+            </p>
+            <p class="testimonial-author">— Priya M.</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-image">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200"
+                alt="Client 2"
+                loading="lazy"
+              />
+            </div>
+            <p class="testimonial-text">
+              "Best salon in Bommasandra! Professional staff, quality products,
+              and excellent service. My hair color turned out exactly as I
+              imagined. Will definitely return!"
+            </p>
+            <p class="testimonial-author">— Anjali R.</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-image">
+              <img
+                src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=200"
+                alt="Client 3"
+                loading="lazy"
+              />
+            </div>
+            <p class="testimonial-text">
+              "Amazing experience! The skin treatment was rejuvenating and the
+              results were visible immediately. The ambiance is luxurious and
+              the staff is so friendly."
+            </p>
+            <p class="testimonial-author">— Kavya S.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Pricing</h2>
+          <div class="accent-line"></div>
+          <p>Transparent pricing for quality services</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3>Hair Services</h3>
+            <ul class="pricing-list">
+              <li>
+                <span>Women's Haircut</span><span class="price">₹500+</span>
+              </li>
+              <li>
+                <span>Men's Haircut</span><span class="price">₹300+</span>
+              </li>
+              <li>
+                <span>Hair Color (Full)</span><span class="price">₹2000+</span>
+              </li>
+              <li>
+                <span>Hair Color (Highlights)</span
+                ><span class="price">₹1500+</span>
+              </li>
+              <li>
+                <span>Hair Spa Treatment</span><span class="price">₹800+</span>
+              </li>
+              <li>
+                <span>Keratin Treatment</span><span class="price">₹3500+</span>
+              </li>
+              <li><span>Hair Styling</span><span class="price">₹600+</span></li>
+            </ul>
+          </div>
+          <div class="pricing-card">
+            <h3>Makeup Services</h3>
+            <ul class="pricing-list">
+              <li>
+                <span>Bridal Makeup</span><span class="price">₹8000+</span>
+              </li>
+              <li>
+                <span>Party Makeup</span><span class="price">₹2500+</span>
+              </li>
+              <li>
+                <span>Fashion Makeup</span><span class="price">₹3000+</span>
+              </li>
+              <li>
+                <span>Engagement Makeup</span><span class="price">₹4000+</span>
+              </li>
+              <li><span>HD Makeup</span><span class="price">₹3500+</span></li>
+              <li>
+                <span>Airbrush Makeup</span><span class="price">₹4500+</span>
+              </li>
+              <li>
+                <span>Basic Makeup</span><span class="price">₹1500+</span>
+              </li>
+            </ul>
+          </div>
+          <div class="pricing-card">
+            <h3>Skin & Beauty</h3>
+            <ul class="pricing-list">
+              <li>
+                <span>Facial Treatment</span><span class="price">₹1200+</span>
+              </li>
+              <li><span>Clean-up</span><span class="price">₹600+</span></li>
+              <li>
+                <span>Threading (Full Face)</span
+                ><span class="price">₹250+</span>
+              </li>
+              <li>
+                <span>Waxing (Full Arms)</span><span class="price">₹400+</span>
+              </li>
+              <li>
+                <span>Waxing (Full Legs)</span><span class="price">₹600+</span>
+              </li>
+              <li>
+                <span>Manicure & Pedicure</span><span class="price">₹800+</span>
+              </li>
+              <li>
+                <span>Bleach (Face & Neck)</span
+                ><span class="price">₹500+</span>
+              </li>
+            </ul>
+          </div>
+          <div class="pricing-card">
+            <h3>Special Packages</h3>
+            <ul class="pricing-list">
+              <li>
+                <span>Bridal Package</span><span class="price">₹25000+</span>
+              </li>
+              <li>
+                <span>Pre-Wedding Package</span
+                ><span class="price">₹15000+</span>
+              </li>
+              <li>
+                <span>Photoshoot Package</span><span class="price">₹5000+</span>
+              </li>
+              <li>
+                <span>Party Ready Package</span
+                ><span class="price">₹4000+</span>
+              </li>
+              <li>
+                <span>Groom Package</span><span class="price">₹3000+</span>
+              </li>
+              <li>
+                <span>Hair & Makeup Combo</span
+                ><span class="price">₹3500+</span>
+              </li>
+              <li>
+                <span>Monthly Beauty Package</span
+                ><span class="price">₹8000+</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Book Your Appointment</h2>
+          <div class="accent-line"></div>
+          <p>Call for bookings and appointments</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-details">
+                <h4>Location</h4>
+                <p>
+                  Bommasandra Industrial Area<br />Bengaluru, Karnataka 560099
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-details">
+                <h4>Phone</h4>
+                <p>
+                  Call us for appointments<br />Available: 10:00 AM - 8:00 PM
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <p>
+                  rajkumartheni110@gmail.com<br />We'll respond within 24 hours
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">⏰</div>
+              <div class="contact-details">
+                <h4>Working Hours</h4>
+                <p>Monday - Sunday<br />10:00 AM - 8:00 PM</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form
+              id="contactForm"
+              action="https://formspree.io/f/manpvkbj"
+              method="POST"
+            >
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required />
+              </div>
+              <div class="form-group">
+                <label for="service">Service Required</label>
+                <input
+                  type="text"
+                  id="service"
+                  name="service"
+                  placeholder="e.g., Bridal Makeup, Hair Color"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell us about your requirements..."
+                ></textarea>
+              </div>
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Appointment Request - London Salon"
+              />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://londonsalonbommasandra.com#contact"
+              />
+              <input type="hidden" name="_template" value="table" />
+              <button type="submit" class="submit-button">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="section-header" style="padding: 3rem 2rem 2rem">
+        <h2>Visit Us</h2>
+        <div class="accent-line"></div>
+        <p>Find us at Bommasandra, Bengaluru</p>
+      </div>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62211.089947384526!2d77.64846147910156!3d12.844632500000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae6d3b64e7f1bb%3A0x9c2d6c8f4c7f8e3a!2sBommasandra%20Industrial%20Area%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="London Salon Location Map"
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>London Salon & Aesthetics</h3>
+          <p>
+            Your trusted destination for premium hair, beauty, and makeup
+            services in Bommasandra, Bengaluru.
+          </p>
+          <p>
+            Established with a commitment to excellence and customer
+            satisfaction.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Services</h3>
+          <a href="#services">Bridal Makeup</a>
+          <a href="#services">Hair Styling</a>
+          <a href="#services">Skin Treatment</a>
+          <a href="#services">Hair Coloring</a>
+          <a href="#services">Professional Photoshoot</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>📍 Bommasandra Industrial Area, Bengaluru 560099</p>
+          <p>📞 Call for Appointments</p>
+          <p>✉️ rajkumartheni110@gmail.com</p>
+          <p>⏰ Mon-Sun: 10:00 AM - 8:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 London Salon & Aesthetics, Bommasandra. All rights
+          reserved. | Designed with excellence
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        menuToggle.classList.toggle("active");
+      });
+
+      // Close menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+          menuToggle.classList.remove("active");
+        });
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Header scroll effect
+      let lastScroll = 0;
+      const header = document.querySelector("header");
+
+      window.addEventListener("scroll", () => {
+        const currentScroll = window.pageYOffset;
+
+        if (currentScroll > 100) {
+          header.style.boxShadow = "0 2px 30px rgba(0,0,0,0.15)";
+        } else {
+          header.style.boxShadow = "0 2px 20px rgba(0,0,0,0.08)";
+        }
+
+        lastScroll = currentScroll;
+      });
+
+      // Form submission
+      document.getElementById("contactForm").addEventListener("submit", (e) => {
+        const form = e.target;
+        const submitButton = form.querySelector(".submit-button");
+
+        // Show loading state
+        submitButton.textContent = "Sending...";
+        submitButton.disabled = true;
+
+        // Let the form submit naturally to Formspree
+        // After submission, Formspree will handle the email
+        setTimeout(() => {
+          submitButton.textContent = "Send Message";
+          submitButton.disabled = false;
+        }, 3000);
+      });
+
+      // Animate on scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -100px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+          }
+        });
+      }, observerOptions);
+
+      // Observe all service cards, gallery items, and testimonial cards
+      document
+        .querySelectorAll(
+          ".service-card, .gallery-item, .testimonial-card, .pricing-card"
+        )
+        .forEach((el) => {
+          el.style.opacity = "0";
+          el.style.transform = "translateY(30px)";
+          el.style.transition = "all 0.6s ease";
+          observer.observe(el);
+        });
+    </script>
+  </body>
+</html>
